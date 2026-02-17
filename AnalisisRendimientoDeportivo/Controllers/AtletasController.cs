@@ -30,6 +30,8 @@ namespace AnalisisRendimientoDeportivo.Controllers
             return atleta != null ? Ok(atleta) : NotFound();
         }
 
+
+        // aca en el body va a aparecer ID, borrar en scalar en el body para que funcione
         [HttpPost]
         public IActionResult Create([FromBody] Atleta newAtleta)
         {
